@@ -1,6 +1,8 @@
 # Introduction
 
-Use KIRI API Dashboard to create and manage API keys for your app to use. First, you need to register for a free account.
+Actually, who needs User Guide today? Hop on to <https://kiri.travel/dev> and try yourself!
+
+However, if you do need something to read, here's what you need. Use KIRI API Dashboard to create and manage API keys for your app to use. First, you need to register for a free account.
 
 ## Register
 
