@@ -1,12 +1,12 @@
 # Introduction #
 
-KIRI API can be accessed in several ways, described in the following subsections. All requests must contain API key, which can be retrieved through the [KIRI API Management Dashboard](https://kiri.travel/dev).
+KIRI API can be accessed in several ways, described in the following subsections. All requests must contain API key, which can be retrieved through the [KIRI API Management Dashboard](https://projectkiri.id/dev).
 
 # API Specifications #
 
 ## Web Service ##
 
-All web service requests should be sent as GET request to <https://kiri.travel/api> (Note in previous versions of API, it's possible to request using POST and/or to different URL. However, such methods are now considered obsolete.)
+All web service requests should be sent as GET request to <https://projectkiri.id/api> (Note in previous versions of API, it's possible to request using POST and/or to different URL. However, such methods are now considered obsolete.)
 
 Parameters are passed in the GET parameters, with the mandatory parameter being `mode` parameter, to determine which service is requested. This parameter and the rest will be explained in the following subsections.
 
@@ -17,7 +17,7 @@ Returned values are formatted in JSON, with guarantee of minimum two variables:
 | `status` | `ok` or `error` | Determines whether the request was performed successfully or not.
 | `message` | Text string (exists when status is `error`) | Explains the specific cause of the error.
 
-Most requests requires API key that can be generated in the [KIRI API Management Dashboard](https://kiri.travel/dev).
+Most requests requires API key that can be generated in the [KIRI API Management Dashboard](https://projectkiri.id/dev).
 
 ### Routing Web Service ###
 
@@ -88,16 +88,16 @@ When findroute request is successful, the server will also return the routing re
 
 Note that KIRI provides three types of image bank that can be accessed through the following URL:
 
-* https://kiri.travel/images/means/[means]/[means_details].png
-* https://kiri.travel/images/means/[means]/baloon/[means_details].png
+* https://projectkiri.id/images/means/[means]/[means_details].png
+* https://projectkiri.id/images/means/[means]/baloon/[means_details].png
 
-Where [means] can retrieved from index 0 of return value, and [means_details] can be retrieved from index 1. For example, here's the URL for baloon image of angkot cicaheumledeng: <https://kiri.travel/images/means/angkot/baloon/cicaheumledeng.png>
+Where [means] can retrieved from index 0 of return value, and [means_details] can be retrieved from index 1. For example, here's the URL for baloon image of angkot cicaheumledeng: <https://projectkiri.id/images/means/angkot/baloon/cicaheumledeng.png>
 
-![Image of Cicaheum Ledeng Angkot](https://kiri.travel/images/means/angkot/baloon/cicaheumledeng.png)
+![Image of Cicaheum Ledeng Angkot](https://projectkiri.id/images/means/angkot/baloon/cicaheumledeng.png)
 
 ### Search Place Web Service ###
 
-The "Routing Web Service" finds the route based upon lat,lng coordinate, which is inconvenient for end users. This service helps to "convert" text string to lat,lng. Note that this request is usually passed again to a third party provider. However using this service guarantees the same result as it is in https://kiri.travel.
+The "Routing Web Service" finds the route based upon lat,lng coordinate, which is inconvenient for end users. This service helps to "convert" text string to lat,lng. Note that this request is usually passed again to a third party provider. However using this service guarantees the same result as it is in https://projectkiri.id.
 To perform routing request, you need to provide the following parameters:
 
 | Parameter | Valid values | Description
@@ -139,7 +139,7 @@ When findplace request is successful, the server must also return the placeresul
 
 ## URL Linking “Smart Direction” ##
 
-Smart Direction works simply by asking the user’s browser to navigate to certain URL. The URL to navigate is as follow: <https://kiri.travel?start=start&finish=finish&locale=locale>
+Smart Direction works simply by asking the user’s browser to navigate to certain URL. The URL to navigate is as follow: <https://projectkiri.id?start=start&finish=finish&locale=locale>
 
 The parameters are explained below:
 
