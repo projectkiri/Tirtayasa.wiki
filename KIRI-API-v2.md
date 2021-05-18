@@ -34,7 +34,8 @@ To perform routing request, you need to provide the following parameters:
 | `apikey` | _16-digit hexadecimals_ | Your API key
 
 The KIRI API service responds with the following format:
-```
+
+```json
 {
 	"status": "ok" or "error"
 	"routingresults": [
@@ -110,7 +111,7 @@ To perform routing request, you need to provide the following parameters:
 
 When findroute request is successful, the server must also return the routing result, which is an array of steps, each containing the description in the format of another array:
 
-```
+```json
 {
 	"status": "ok" or "error"
 	"searchresult": [
